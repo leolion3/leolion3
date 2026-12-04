@@ -1,108 +1,190 @@
-<p align="center">
-  <a href="https://www.buymeacoffee.com/leolion" target="_blank" rel="noreferrer"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="100" /></a>
-  <a href="https://www.github.com/leolion3" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/leolion3?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a><a href="https://www.twitch.tv/xLeoLion3" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/twitch/status/xLeoLion3?logo=twitchsx&style=for-the-badge&color=0891b2&labelColor=1c1917&label=TWITCH+STATUS" /></a>
-</p>
+<div align="center">
 
-Welcome to my profile!👋
+<a href="https://leonardhaddad.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Leonard Haddad — Software Engineer, AI Consultant, and CEO at IsraTech" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
+</a>
 
-My name is **Leonard Haddad**! I'm a 25 year old software developer from Israel currently residing in Germany.
-
-<p align="center">
-  <i>described by colleagues, clients, friends and family as</i><br>
-  <b>
-    <code>"a whole IT department - in one person."</code>
-    <br>⚡<code>"Real-life Tony Stark"</code>⚡    
-  </b>
-</p>
+<br />
 
 <p align="center">
-  <b>Visitor count</b>
-  <br>
-  <img src="https://profile-counter.glitch.me/leolion3/count.svg"/>
-  <br>
-  <img src="https://media0.giphy.com/media/5bGYUuT3VEVLa/giphy.gif"/>
+  <a href="https://leonardhaddad.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" />
+      <img alt="leonardhaddad.com" src="./assets/btn-portfolio-dark.svg" height="36" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://isratech.software">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-isratech-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-isratech-light.svg" />
+      <img alt="isratech.software" src="./assets/btn-isratech-dark.svg" height="36" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://glassdock.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-glassdock-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-glassdock-light.svg" />
+      <img alt="glassdock.dev" src="./assets/btn-glassdock-dark.svg" height="36" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://www.linkedin.com/in/leonard-haddad-251547210">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" />
+      <img alt="LinkedIn" src="./assets/btn-linkedin-dark.svg" height="36" />
+    </picture>
+  </a>&nbsp;
+  <a href="mailto:haddad@isratech.software">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" />
+      <img alt="Email" src="./assets/btn-email-dark.svg" height="36" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://www.buymeacoffee.com/leolion">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-coffee-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-coffee-light.svg" />
+      <img alt="Buy Me a Coffee" src="./assets/btn-coffee-dark.svg" height="36" />
+    </picture>
+  </a>
+</p>
+
+</div>
+
+### Ecosystem & Flagship Work
+
+<p align="center">
+  <a href="https://leonardhaddad.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-portfolio-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-portfolio-light.svg" />
+      <img alt="leonardhaddad.com — Engineering Portfolio" src="./assets/card-portfolio-dark.svg" width="32.4%" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://isratech.software">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-isratech-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-isratech-light.svg" />
+      <img alt="isratech.software — AI & Software Consulting" src="./assets/card-isratech-dark.svg" width="32.4%" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://glassdock.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-glassdock-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-glassdock-light.svg" />
+      <img alt="glassdock.dev — Ad-Free Dark-Glass TV Launcher" src="./assets/card-glassdock-dark.svg" width="32.4%" />
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-    <a href="_blank" rel="nofollow" data-target="animated-image.originalLink"><img src="https://raw.githubusercontent.com/leolion3/leolion3/master/media/toothless-dancing-toothless.gif" style="height: 30px"></a>
-  <a href="https://discord.com/users/LeoLion3#9010" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /></a> <a href="https://www.facebook.com/IsratechSoftware" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" /></a> <a href="https://www.github.com/leolion3" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a> <a href="http://www.instagram.com/xleolion3" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /></a> <a href="https://www.linkedin.com/in/leonard-haddad-251547210" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a> <a href="http://www.medium.com/@leolion" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" width="32" height="32" /></a> <a href="https://www.stackoverflow.com/users/13399409/leolion3" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" width="32" height="32" /></a> <a href="https://www.youtube.com/c/StrongLions" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" width="32" height="32" /></a><a href="https://www.twitch.tv/xLeoLion3" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitch.svg" width="32" height="32" /></a>
-  <a href="_blank" rel="nofollow" data-target="animated-image.originalLink"><img src="https://raw.githubusercontent.com/leolion3/leolion3/master/media/toothless-dancing-toothless.gif" style="height: 30px; transform: scaleX(-1) !important"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
 </p>
 
+### Core Arsenal
 
-<p align="center"><i><b>Some of my skills</b></i><br><br>
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a>
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a><a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" width="36" height="36" alt="C#" /></a>
-<a href="https://go.dev/doc/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/go-colored.svg" width="36" height="36" alt="Go" /></a>
-<a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
-<a href="https://kotlinlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/kotlin-colored.svg" width="36" height="36" alt="Kotlin" /></a>
-<a href="https://www.perl.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/perl-colored.svg" width="36" height="36" alt="Perl" /></a>
-<a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" width="36" height="36" alt="PHP" /></a>
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><br>
-<a href="https://flask.palletsprojects.com/en/2.0.x/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flask-colored.svg" width="36" height="36" alt="Flask" /></a>
-<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a>
-<a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/django-colored.svg" width="36" height="36" alt="Django" /></a>
-<a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flutter-colored.svg" width="36" height="36" alt="Flutter" /></a>
-<a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" /></a>
-<a href="adobe.com/uk/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/illustrator-colored.svg" width="36" height="36" alt="Illustrator" /></a>
-<a href="https://www.adobe.com/uk/products/aftereffects.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aftereffects-colored.svg" width="36" height="36" alt="After Effects" /></a>
-<a href="https://www.adobe.com/uk/products/premiere.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/premierepro-colored.svg" width="36" height="36" alt="Premiere Pro" /></a>
-<a href="https://metamask.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/metamask-colored.svg" width="36" height="36" alt="MetaMask" /></a>
-<a href="https://ethereum.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ethereum-colored.svg" width="36" height="36" alt="Ethereum" /></a>
-<a href="https://polygon.technology/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/polygon-colored.svg" width="36" height="36" alt="Polygon" /></a>
-<a href="https://solana.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/solana-colored.svg" width="36" height="36" alt="Solana" /></a>
-<a href="https://www.haskell.org/" target="_blank" rel="noreferrer"><img src="https://user-images.githubusercontent.com/45939246/203198835-76f34839-354b-485b-b136-969d8000d5ed.svg" width="36" height="36" alt="Haskell" /></a><br>
-  <a href="https://ui.com/consoles" target="_blank" rel="noreferrer"><img src="https://user-images.githubusercontent.com/45939246/203199313-0094e27a-61f8-434f-8764-7ccfbcad5fa4.svg" width="36" height="36" alt="Unifi" /></a>
-  <a href="https://spring.io/projects/spring-boot" target="_blank" rel="noreferrer"><img src="https://user-images.githubusercontent.com/45939246/203199457-a686c36a-c8a7-4b03-9d8d-36af5042625f.svg" width="36" height="36" alt="Spring Boot" /></a>
-  <a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer"><img src="https://user-images.githubusercontent.com/45939246/203199581-72270c32-a9d3-4ed7-8817-7aa849065581.svg" width="36" height="36" alt="Spring Boot" /></a>
-  <a href="https://www.docker.io/" target="_blank" rel="noreferrer"><img src="https://user-images.githubusercontent.com/45939246/203199993-ed1398bd-5008-48dd-8393-bf7f2b608e64.svg" width="36" height="36" alt="Docker" /></a>
-  <a href="https://developer.android.com/studio" target="_blank" rel="noreferrer"><img src="https://user-images.githubusercontent.com/45939246/203200421-4f24d9a6-d0e6-47d5-942e-c96faf5d25de.svg" width="36" height="36" alt="Android Studio" /></a>
-  <a href="https://www.metasploit.com/" target="_blank" rel="noreferrer"><img src="https://user-images.githubusercontent.com/45939246/203200094-7440df2f-c2d5-48b2-9e4d-21522109b755.svg" width="36" height="36" alt="Metasploit" /></a>
-  <a href="https://www.office.com/" target="_blank" rel="noreferrer"><img src="https://user-images.githubusercontent.com/45939246/203199855-bc55d35c-6910-4e9a-be12-949be6b4ea99.svg" width="36" height="36" alt="Microsoft Office" /></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img alt="Core Arsenal — Languages, Frameworks, Cloud, and AI Stack" src="./assets/stack-dark.svg" width="100%" />
+  </picture>
 </p>
 
-<details id="github-stats">
-  <summary>
-  	<b style="color: purple;">Github stats</b>
-  </summary>
-  <div align="center">
-    <a href="http://www.github.com/leolion3">
-      <img src="https://github-readme-stats.vercel.app/api?username=leolion3&show_icons=true&hide=&count_private=true&title_color=3382ed&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="leolion3's GitHub stats" style="width:45%"/>
-    </a>
-    <a href="http://www.github.com/leolion3">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=leolion3&stroke=ffffff&background=1c1917&ring=3382ed&fire=3382ed&currStreakNum=ffffff&currStreakLabel=3382ed&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" style="width:45%">
-    </a>
-  </div>
-  <div align="center">
-    <a href="http://www.github.com/leolion3">
-      <img src="https://raw.githubusercontent.com/leolion3/leolion3/snake/github-snake.svg" alt="GitHub Commits Graph" style="width:100%">
-    </a>
-  </div>
-  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));">
-    <div style="margin-left: auto; margin-right: auto">
-      <a href="https://github.com/leolion3">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=leolion3&langs_count=10&title_color=3382ed&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" align="left">
-      </a>
-    </div>
-    <div style="margin-left: auto; margin-right: auto">
-      <a href="https://github.com/leolion3/University_Stuff">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=leolion3&repo=University_Stuff&title_color=3382ed&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" align="right">
-      </a>
-      <a href="https://github.com/leolion3/Simple-File-Transferer-Android">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=leolion3&repo=Simple-File-Transferer-Android&title_color=3382ed&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" align="right">
-      </a>
-    </div>
-  </div>
+### Experience & Leadership
 
-  <table>
-      <tbody>
-          <tr></tr>
-      </tbody>
-  </table>
+| Period | Role | Organization | Stack & Focus |
+| :--- | :--- | :--- | :--- |
+| `01/2022 – Present` | **Founder & CEO** | [**IsraTech**](https://isratech.software) | AI Integration, Software Architecture, Cloud & [Citadel Security](https://isratech.software/security) |
+| `04/2023 – Present` | **Senior Software Engineer \| Consultant** | [**Horváth.AI**](https://www.horvath-partners.com/) | Python, TypeScript, ReactJS, Docker, Enterprise AI |
+| `10/2024 – 04/2025` | **Full-Stack Software Engineer** | [**German Aerospace Center (DLR)**](https://www.dlr.de/) | Python, TypeScript, ReactJS, RabbitMQ, Docker |
+| `01/2022 – 09/2024` | **Full-Stack Engineer \| FirstSpirit® Dev** | [**adesso SE AG**](https://www.adesso.de/) | Java (EE), Python, Spring Boot, ReactJS, Angular |
+
+### Featured Engineering & Open Source
+
+| Project | Description | Links |
+| :--- | :--- | :--- |
+| **GlassDock** | Lightweight, ad-free, dark-glass custom TV launcher for Fire TV Stick, Android TV & Google TV — built in Kotlin with a direct Settings Hub, Home Assistant remote webhooks, SHA-256 verified auto-updates, and a 1080p Bing screensaver. | [Website & Guide](https://glassdock.dev) · [Source](https://github.com/leolion3/GlassDock) |
+| **IsraTech & Citadel** | AI & software consulting firm in Bremen serving globally — combining LLM workflow integration, scalable cloud platforms, and next-gen security & network infrastructure deployments. | [IsraTech](https://isratech.software) · [Citadel](https://isratech.software/security) |
+| **SmellInspector Companion** | Microservice architecture (`ReactJS`, `Python Flask`, `Tailwind`) controlling SmartNanoTubes olfactory sensors with live machine-learning re-training. | [Source](https://github.com/leolion3/SmartNanoTubes-SmellInspector-Companion) · [Master's Thesis](https://leolion3.github.io/University_Stuff/Publications/MA_leonard_haddad.pdf) |
+| **HP OfficeJet Pro 8020 Proxy** | Self-hosted local web UI and IPP/eSCL network proxy built in `TypeScript` and `Python` for full local printer & scanner control. | [Source](https://github.com/leolion3/hp_officejet_8020) · [Docs](https://leolion3.github.io/hp_officejet_8020/) |
+| **Easy File Transfer Suite** | Cross-platform LAN file transfer ecosystem using raw sockets — spanning a JavaFX desktop app, an Android client, and a Python CLI. | [PC](https://github.com/leolion3/Simple-File-Transfer-PC) · [Android](https://github.com/leolion3/Simple-File-Transferer-Android) · [CLI](https://github.com/leolion3/Portfolio/tree/master/Python/FileSender) |
+| **RS3 D&D Notifier Bot** | Dockerized Python bot using `APScheduler` to track RuneScape 3 events and dispatch real-time alerts across Telegram and Discord. | [Source](https://github.com/leolion3/RuneScape-D-and-D-Bot) · [Container](https://github.com/leolion3/RuneScape-D-and-D-Bot/pkgs/container/runescape-d-and-d-bot) |
+| **Project Deep Anatomy** | Master's research project built with `Python` and `TensorFlow` in collaboration with Fraunhofer MEVIS for anatomical structure analysis. | [Project Site](https://www.deepanatomy.de/) |
+| **B-More-Human (RoboCup)** | Bachelor's thesis *(Grade 1.3)* adding dynamic emotional states and cheering reactions to humanoid B-Human football robots in `C++`. | [Publication PDF](https://leolion3.github.io/University_Stuff/Publications/BA_B-More-Human_leonard_haddad_SoSe22.pdf) |
+
+<details>
+<summary><strong>Academic Publications &amp; The Arsenal (30+ Utilities, AI Wrappers &amp; Sysadmin Tools)</strong></summary>
+
+<br />
+
+#### Academic Publications
+- **Nobody Nose — An Evaluation of Nanotube-Based Olfactory Sensory for Neonatal Applications** *(Master's Thesis)* — ML-based smell classification using nanotube sensors · [Read PDF](https://leolion3.github.io/University_Stuff/Publications/MA_leonard_haddad.pdf)
+- **B-More-Human — Dynamic Cheering Reactions for Humanoid Football Robots** *(Bachelor's Thesis, Grade 1.3)* · [Read PDF](https://leolion3.github.io/University_Stuff/Publications/BA_B-More-Human_leonard_haddad_SoSe22.pdf)
+- **Trash Separation Using AI** — Prototype paper proposing robot-arm waste separation at scale using IoT · [Read PDF](https://leolion3.github.io/University_Stuff/Publications/trash-separation.pdf)
+- **Cyberbullying Analysis** — Academic study on root causes, patterns, and prevention in digital spaces · [Read PDF](https://leolion3.github.io/University_Stuff/Publications/IuG.pdf)
+
+#### The Arsenal
+- **AI & API Wrappers:** [Perplexity](https://github.com/leolion3/ai-wrappers/tree/main/PerplexityWrapper) · [Azure Assistants](https://github.com/leolion3/ai-wrappers/tree/main/AzureAssistantsWrapper) · [Azure DALL-E](https://github.com/leolion3/ai-wrappers/tree/main/DallEWrapper) · [VAPI Voice AI](https://github.com/leolion3/Portfolio/tree/master/Python/VAPIWrapper) · [MSAL Graph API](https://github.com/leolion3/Portfolio/tree/master/Python/GraphAPI) · [RabbitMQ Adapter](https://github.com/leolion3/Portfolio/tree/master/Python/RabbitMQConnector)
+- **OS & Sysadmin:** [Windows 11 Debloat Tools](https://github.com/leolion3/windows-11-debloat-tools) · [Extended Netstat Scanner](https://github.com/leolion3/Portfolio/tree/master/Powershell/extended-netstat) · [Windows Terminal Oh-My-Posh](https://github.com/leolion3/Portfolio/tree/master/Powershell/Customization) · [Linux Oh-My-Zsh Setup](https://github.com/leolion3/Portfolio/tree/master/Linux/Customization/Oh-My-Zsh) · [DLU Server Automation](https://gist.github.com/leolion3/ccf654ab60c8e110c65ef948da6af461)
+- **Other & Fun:** [Electron Screen Recorder](https://github.com/leolion3/electron-screen-recorder) · [Advent of Code 2025](https://github.com/leolion3/advent-of-code-2025) · [2024](https://github.com/leolion3/advent-of-code-2024) · [2023](https://github.com/leolion3/advent-of-code-2023) · [Full Tool Index on leonardhaddad.com](https://leonardhaddad.com/#arsenal)
+
 </details>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</p>
+
+### Live GitHub Telemetry
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img alt="GitHub Telemetry for leolion3" src="./assets/stats-dark.svg" width="49%" />
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg" />
+    <img alt="Language Footprint for leolion3" src="./assets/languages-dark.svg" width="49%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg" />
+    <img alt="GitHub Contribution Graph Snake" src="./assets/snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <sub>
+    <strong>Let's build something great.</strong>
+    &nbsp;·&nbsp; <a href="https://leonardhaddad.com">Portfolio</a>
+    &nbsp;·&nbsp; <a href="https://isratech.software">IsraTech</a>
+    &nbsp;·&nbsp; <a href="https://glassdock.dev">GlassDock</a>
+    &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/leonard-haddad-251547210">LinkedIn</a>
+    &nbsp;·&nbsp; <a href="mailto:haddad@isratech.software">haddad@isratech.software</a>
+    &nbsp;·&nbsp; <a href="https://www.stackoverflow.com/users/13399409/leolion3">Stack Overflow</a>
+    &nbsp;·&nbsp; <a href="https://medium.com/@leolion">Medium</a>
+    &nbsp;·&nbsp; <a href="https://www.youtube.com/c/StrongLions">YouTube</a>
+    &nbsp;·&nbsp; <a href="https://leolions-merch.creator-spring.com/">Merch</a>
+  </sub>
+  <br />
+  <sub>100% self-contained profile — all SVGs &amp; live telemetry are generated inside this repository via GitHub Actions with zero external widget dependencies.</sub>
+</p>

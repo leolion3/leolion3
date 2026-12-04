@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="222" viewBox="0 0 590 222" fill="none" role="img" aria-label="Language Footprint across leolion3 repositories">
+  <defs>
+    <linearGradient id="lgTop" x1="0" y1="0" x2="590" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <clipPath id="lgClip">
+      <rect width="590" height="222" rx="16"/>
+    </clipPath>
+    <clipPath id="barClip">
+      <rect x="24" y="66" width="542" height="14" rx="7"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#lgClip)">
+    <rect width="590" height="222" fill="#0f172a"/>
+    <rect x="0" y="0" width="590" height="3" fill="url(#lgTop)"/>
+
+    <text x="24" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="750" fill="#f8fafc">Language Footprint</text>
+    <text x="566" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#64748b">13 languages · original repos</text>
+
+    <rect x="24" y="66" width="542" height="14" rx="7" fill="#1e293b"/>
+    <g clip-path="url(#barClip)">
+      <rect x="24.00" y="66" width="347.97" height="14" fill="#f89820"/>
+      <rect x="371.97" y="66" width="89.15" height="14" fill="#3572A5"/>
+      <rect x="461.12" y="66" width="38.85" height="14" fill="#3178c6"/>
+      <rect x="499.97" y="66" width="22.66" height="14" fill="#A97BFF"/>
+      <rect x="522.62" y="66" width="15.22" height="14" fill="#663399"/>
+      <rect x="537.84" y="66" width="28.16" height="14" fill="#64748b"/>
+    </g>
+
+    <circle cx="30" cy="104" r="5" fill="#f89820"/><text x="44" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="650" fill="#f8fafc">Java</text><text x="282" y="108" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#94a3b8">64.2%</text><rect x="44" y="115" width="238" height="4" rx="2" fill="#1e293b"/><rect x="44" y="115" width="152.8" height="4" rx="2" fill="#f89820"/>
+    <circle cx="312" cy="104" r="5" fill="#3572A5"/><text x="326" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="650" fill="#f8fafc">Python</text><text x="564" y="108" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#94a3b8">16.4%</text><rect x="326" y="115" width="238" height="4" rx="2" fill="#1e293b"/><rect x="326" y="115" width="39.1" height="4" rx="2" fill="#3572A5"/>
+    <circle cx="30" cy="138" r="5" fill="#3178c6"/><text x="44" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="650" fill="#f8fafc">TypeScript</text><text x="282" y="142" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#94a3b8">7.2%</text><rect x="44" y="149" width="238" height="4" rx="2" fill="#1e293b"/><rect x="44" y="149" width="17.1" height="4" rx="2" fill="#3178c6"/>
+    <circle cx="312" cy="138" r="5" fill="#A97BFF"/><text x="326" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="650" fill="#f8fafc">Kotlin</text><text x="564" y="142" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#94a3b8">4.2%</text><rect x="326" y="149" width="238" height="4" rx="2" fill="#1e293b"/><rect x="326" y="149" width="9.9" height="4" rx="2" fill="#A97BFF"/>
+    <circle cx="30" cy="172" r="5" fill="#663399"/><text x="44" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="650" fill="#f8fafc">CSS</text><text x="282" y="176" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#94a3b8">2.8%</text><rect x="44" y="183" width="238" height="4" rx="2" fill="#1e293b"/><rect x="44" y="183" width="6.7" height="4" rx="2" fill="#663399"/>
+    <circle cx="312" cy="172" r="5" fill="#64748b"/><text x="326" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="650" fill="#f8fafc">Other</text><text x="564" y="176" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#94a3b8">5.2%</text><rect x="326" y="183" width="238" height="4" rx="2" fill="#1e293b"/><rect x="326" y="183" width="12.4" height="4" rx="2" fill="#64748b"/>
+
+    <text x="24" y="207" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#64748b">Computed directly from GitHub API · zero external widgets</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="589" height="221" rx="15.5" stroke="#334155" stroke-width="1"/>
+</svg>

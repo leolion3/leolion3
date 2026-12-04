@@ -1,0 +1,29 @@
+{
+  "username": "leolion3",
+  "public_repos": 36,
+  "own_repos": 17,
+  "followers": 15,
+  "following": 12,
+  "total_stars": 35,
+  "total_forks": 5,
+  "created_year": 2018,
+  "glassdock_version": "v1.3",
+  "glassdock_stars": 9,
+  "contributions_year": null,
+  "updated_at": "2026-12-04",
+  "languages": {
+    "Java": 2500001,
+    "Python": 640522,
+    "TypeScript": 279097,
+    "Kotlin": 162790,
+    "CSS": 109333,
+    "HTML": 66286,
+    "Processing": 64434,
+    "Shell": 26302,
+    "PowerShell": 24258,
+    "JavaScript": 9360,
+    "Batchfile": 6595,
+    "Dockerfile": 2688,
+    "TeX": 2385
+  }
+}

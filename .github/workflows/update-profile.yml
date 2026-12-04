@@ -1,0 +1,58 @@
+name: Update Self-Contained Profile Assets
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - master
+    paths:
+      - "scripts/generate_assets.py"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-assets
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh live telemetry & regenerate SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_assets.py
+
+      - name: Generate contribution snake (dark & light)
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-light.svg?color_snake=#4d7c0f&color_dots=#eef2f6,#d9f99d,#a3e635,#65a30d,#3f6212
+            assets/snake-dark.svg?palette=github-dark&color_snake=#b5e853&color_dots=#161b22,#243b15,#3f6212,#65a30d,#b5e853
+
+      - name: Commit updated self-contained assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ scripts/stats_cache.json
+          if git diff --cached --quiet; then
+            echo "No asset changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: refresh self-contained profile assets [skip ci]"
+          git push
