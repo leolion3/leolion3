@@ -1,15 +1,5 @@
-<h1 align="center">Hey, I'm Leonard Haddad 👋</h1>
-
 <p align="center">
-  Software engineer from Israel, living in Germany — founder of <a href="https://isratech.software"><b>IsraTech</b></a> &amp; creator of <a href="https://glassdock.dev"><b>GlassDock</b></a>.
-</p>
-
-<p align="center">
-  <i>described by colleagues, clients, friends and family as</i><br>
-  <b>
-    <code>"a whole IT department - in one person."</code><br>
-    ⚡ <code>"Real-life Tony Stark"</code> ⚡
-  </b>
+  <a href="https://leonardhaddad.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img alt="Hey, I'm Leonard Haddad — Software engineer from Israel, living in Germany. Described as a whole IT department in one person, Real-life Tony Stark." src="./assets/hero-dark.svg" width="816" /></picture></a>
 </p>
 
 <p align="center">
