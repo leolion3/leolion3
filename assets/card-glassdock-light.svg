@@ -1,35 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="428" height="194" viewBox="0 0 428 194" fill="none" role="img" aria-label="glassdock.dev">
+<svg xmlns="http://www.w3.org/2000/svg" width="368" height="204" viewBox="0 0 368 204" fill="none" role="img" aria-label="glassdock.dev">
   <defs>
-    <linearGradient id="cbg_glassdockdl" x1="4" y1="4" x2="424" y2="190" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#f4f8ff"/>
-      <stop offset="100%" stop-color="#ffffff"/>
+    <linearGradient id="csh_glassdockdl" x1="4" y1="4" x2="224" y2="149" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="corb_glassdockdl" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(214.0 38) scale(170 95)">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="csh_glassdockdl" x1="4" y1="4" x2="244" y2="144" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.01"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="crim_glassdockdl" x1="4" y1="4" x2="424" y2="190" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
-      <stop offset="55%" stop-color="#94a3b8" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.40"/>
+    <linearGradient id="crim_glassdockdl" x1="4" y1="4" x2="4" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.07"/>
     </linearGradient>
     <clipPath id="cclip_glassdockdl">
-      <rect x="4" y="4" width="420" height="186" rx="15"/>
+      <rect x="4" y="4" width="360" height="196" rx="16"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#cclip_glassdockdl)">
-    <rect x="4" y="4" width="420" height="186" fill="url(#cbg_glassdockdl)"/>
-    <rect x="4" y="4" width="420" height="186" fill="url(#corb_glassdockdl)"/>
-    <rect x="4" y="4" width="420" height="186" fill="url(#csh_glassdockdl)"/>
-    <line x1="52" y1="5" x2="376" y2="5" stroke="#ffffff" stroke-opacity="0.85" stroke-width="1" stroke-linecap="round"/>
+    <rect x="4" y="4" width="360" height="196" fill="#0f172a" fill-opacity="0.035"/>
+    <rect x="4" y="4" width="360" height="196" fill="url(#csh_glassdockdl)"/>
+    <line x1="40" y1="5" x2="328" y2="5" stroke="rgba(255,255,255,0.85)" stroke-width="1" stroke-linecap="round"/>
 
-    <g transform="translate(192.0, 19)"><svg width="44" height="44" viewBox="0 0 512 512"><defs>
+    <g transform="translate(162.0, 19)"><svg width="44" height="44" viewBox="0 0 512 512"><defs>
     <linearGradient id="gd_light_bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#10203b"/>
       <stop offset="55%" stop-color="#070e1a"/>
@@ -68,14 +57,14 @@
   <rect x="260" y="378" width="44" height="36" rx="10" fill="#ef4444"/>
   <circle cx="354" cy="396" r="18" fill="#ffffff" fill-opacity="0.85"/></svg></g>
 
-    <text x="214.0" y="84" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="750" fill="#1f2328">glassdock.dev</text>
-    <text x="214.0" y="101" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#7c3aed">Open Source · v1.3</text>
+    <text x="184.0" y="86" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="750" fill="#1f2328">glassdock.dev</text>
+    <text x="184.0" y="105" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#7c3aed">Open Source · v1.3</text>
 
-    <text x="214.0" y="123" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#334155">Ad-free dark-glass custom TV launcher for Fire TV,</text>
-    <text x="214.0" y="140" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#656d76">Android TV &amp; Google TV with Home Assistant webhooks.</text>
+    <text x="184.0" y="127" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#334155">Ad-free dark-glass TV launcher for</text>
+    <text x="184.0" y="145" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#656d76">Fire TV, Android TV &amp; Google TV.</text>
 
-    <rect x="108.5" y="150" width="54" height="24" rx="7" fill="#ffffff" fill-opacity="0.75" stroke="#cbd5e1" stroke-width="1"/><text x="135.5" y="166" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#334155">Kotlin</text><rect x="170.5" y="150" width="62" height="24" rx="7" fill="#ffffff" fill-opacity="0.75" stroke="#cbd5e1" stroke-width="1"/><text x="201.5" y="166" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#334155">Fire TV</text><rect x="240.5" y="150" width="79" height="24" rx="7" fill="#ffffff" fill-opacity="0.75" stroke="#cbd5e1" stroke-width="1"/><text x="280.0" y="166" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#334155">Android TV</text>
+    <rect x="68.5" y="158" width="60" height="26" rx="7" fill="#ffffff" fill-opacity="0.75" stroke="rgba(15,23,42,0.10)" stroke-width="1"/><text x="98.5" y="175" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#334155">Kotlin</text><rect x="136.5" y="158" width="68" height="26" rx="7" fill="#ffffff" fill-opacity="0.75" stroke="rgba(15,23,42,0.10)" stroke-width="1"/><text x="170.5" y="175" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#334155">Fire TV</text><rect x="212.5" y="158" width="87" height="26" rx="7" fill="#ffffff" fill-opacity="0.75" stroke="rgba(15,23,42,0.10)" stroke-width="1"/><text x="256.0" y="175" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#334155">Android TV</text>
   </g>
 
-  <rect x="4.5" y="4.5" width="419" height="185" rx="14.5" stroke="url(#crim_glassdockdl)" stroke-width="1.1"/>
+  <rect x="4.5" y="4.5" width="359" height="195" rx="15.5" fill="none" stroke="url(#crim_glassdockdl)" stroke-width="1"/>
 </svg>

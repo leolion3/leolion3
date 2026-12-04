@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://leonardhaddad.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img alt="Hey, I'm Leonard Haddad — Software engineer from Israel, living in Germany. Described as a whole IT department in one person, Real-life Tony Stark." src="./assets/hero-dark.svg" width="816" /></picture></a>
+  <a href="https://leonardhaddad.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img alt="Hey, I'm Leonard Haddad — Software engineer from Israel, living in Germany. Described as a whole IT department in one person, Real-life Tony Stark." src="./assets/hero-dark.svg" width="520" /></picture></a>
 </p>
 
 <p align="center">
@@ -71,36 +71,29 @@
   <a href="https://www.instagram.com/xleolion3" title="Instagram"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/social-instagram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/social-instagram-light.svg" /><img alt="Instagram" src="./assets/icons/social-instagram-dark.svg" width="44" height="44" /></picture></a><a href="https://www.stackoverflow.com/users/13399409/leolion3" title="Stack Overflow"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/social-stackoverflow-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/social-stackoverflow-light.svg" /><img alt="Stack Overflow" src="./assets/icons/social-stackoverflow-dark.svg" width="44" height="44" /></picture></a><a href="https://medium.com/@leolion" title="Medium"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/social-medium-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/social-medium-light.svg" /><img alt="Medium" src="./assets/icons/social-medium-dark.svg" width="44" height="44" /></picture></a><a href="https://www.youtube.com/c/StrongLions" title="YouTube"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/social-youtube-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/social-youtube-light.svg" /><img alt="YouTube" src="./assets/icons/social-youtube-dark.svg" width="44" height="44" /></picture></a><a href="https://www.twitch.tv/xLeoLion3" title="Twitch"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/social-twitch-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/social-twitch-light.svg" /><img alt="Twitch" src="./assets/icons/social-twitch-dark.svg" width="44" height="44" /></picture></a>
 </p>
 
-<table align="center">
-  <tr>
-    <th align="left">Ecosystem</th>
-    <th align="left">Open Source &amp; Research</th>
-    <th align="left">Connect</th>
-  </tr>
-  <tr>
-    <td valign="top">
-      <a href="https://leonardhaddad.com">Portfolio (Personal) ↗</a><br />
-      <a href="https://isratech.software">IsraTech (Business) ↗</a><br />
-      <a href="https://isratech.software/security">IsraTech Citadel (Security) ↗</a><br />
-      <a href="https://glassdock.dev">GlassDock (Fire TV Launcher) ↗</a>
-    </td>
-    <td valign="top">
-      <a href="https://github.com/leolion3/GlassDock">GlassDock on GitHub ↗</a><br />
-      <a href="https://github.com/leolion3/hp_officejet_8020">HP OfficeJet 8020 Proxy ↗</a><br />
-      <a href="https://github.com/leolion3/SmartNanoTubes-SmellInspector-Companion">SmellInspector ML Companion ↗</a><br />
-      <a href="https://leonardhaddad.com/#publications">Academic Publications ↗</a>
-    </td>
-    <td valign="top">
-      <a href="mailto:sales@isratech.software">sales@isratech.software</a><br />
-      <a href="https://www.linkedin.com/in/leonard-haddad/">LinkedIn ↗</a><br />
-      <a href="https://www.instagram.com/xleolion3">Instagram ↗</a><br />
-      <a href="https://www.buymeacoffee.com/leolion">Buy Me a Coffee ↗</a>
-    </td>
-  </tr>
-</table>
-
 <p align="center">
   <sub>
-    © Leonard Haddad · Bremen, Germany · <a href="mailto:sales@isratech.software">sales@isratech.software</a> &nbsp;·&nbsp; <a href="https://github.com/leolion3?tab=repositories">Open Source on GitHub</a> · <a href="https://leolions-merch.creator-spring.com/">Merch</a>
+    <b>Ecosystem:</b>
+    <a href="https://leonardhaddad.com">Portfolio ↗</a> ·
+    <a href="https://isratech.software">IsraTech ↗</a> ·
+    <a href="https://isratech.software/security">Citadel Security ↗</a> ·
+    <a href="https://glassdock.dev">GlassDock ↗</a>
+    <br />
+    <b>Open Source:</b>
+    <a href="https://github.com/leolion3/GlassDock">GlassDock Repo ↗</a> ·
+    <a href="https://github.com/leolion3/hp_officejet_8020">HP OfficeJet Proxy ↗</a> ·
+    <a href="https://github.com/leolion3/SmartNanoTubes-SmellInspector-Companion">SmellInspector ML ↗</a> ·
+    <a href="https://leonardhaddad.com/#publications">Publications ↗</a>
+    <br />
+    <b>Connect:</b>
+    <a href="mailto:sales@isratech.software">sales@isratech.software</a> ·
+    <a href="https://www.linkedin.com/in/leonard-haddad/">LinkedIn ↗</a> ·
+    <a href="https://www.instagram.com/xleolion3">Instagram ↗</a> ·
+    <a href="https://www.buymeacoffee.com/leolion">Buy Me a Coffee ↗</a> ·
+    <a href="https://leolions-merch.creator-spring.com/">Merch ↗</a>
   </sub>
+</p>
+
+<p align="center">
+  <sub>© Leonard Haddad · Bremen, Germany · <a href="mailto:sales@isratech.software">sales@isratech.software</a></sub>
 </p>
