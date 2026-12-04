@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/leonard-haddad-251547210"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" /><img alt="LinkedIn" src="./assets/btn-linkedin-dark.svg" height="38" /></picture></a><a href="mailto:haddad@isratech.software"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img alt="Email" src="./assets/btn-email-dark.svg" height="38" /></picture></a><a href="https://leolions-merch.creator-spring.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-merch-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-merch-light.svg" /><img alt="Merch" src="./assets/btn-merch-dark.svg" height="38" /></picture></a><a href="https://www.buymeacoffee.com/leolion"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-coffee-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-coffee-light.svg" /><img alt="Buy Me a Coffee" src="./assets/btn-coffee-dark.svg" height="38" /></picture></a>
+  <a href="https://www.linkedin.com/in/leonard-haddad/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" /><img alt="LinkedIn — Leonard Haddad" src="./assets/btn-linkedin-dark.svg" height="38" /></picture></a><a href="mailto:sales@isratech.software"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img alt="Email sales@isratech.software" src="./assets/btn-email-dark.svg" height="38" /></picture></a><a href="https://leolions-merch.creator-spring.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-merch-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-merch-light.svg" /><img alt="Leonard Haddad Merch Store" src="./assets/btn-merch-dark.svg" height="38" /></picture></a><a href="https://www.buymeacoffee.com/leolion"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-coffee-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-coffee-light.svg" /><img alt="Buy Me a Coffee" src="./assets/btn-coffee-dark.svg" height="38" /></picture></a>
 </p>
 
 <br />
@@ -25,7 +25,7 @@
 <h3 align="center">Featured</h3>
 
 <p align="center">
-  <a href="https://leonardhaddad.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-portfolio-light.svg" /><img alt="leonardhaddad.com" src="./assets/card-portfolio-dark.svg" width="408" /></picture></a><a href="https://isratech.software"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-isratech-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-isratech-light.svg" /><img alt="isratech.software" src="./assets/card-isratech-dark.svg" width="408" /></picture></a><a href="https://glassdock.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-glassdock-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-glassdock-light.svg" /><img alt="glassdock.dev" src="./assets/card-glassdock-dark.svg" width="408" /></picture></a><a href="https://github.com/leolion3?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-projects-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-projects-light.svg" /><img alt="More Builds & Research" src="./assets/card-projects-dark.svg" width="408" /></picture></a>
+  <a href="https://leonardhaddad.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-portfolio-light.svg" /><img alt="Leonard Haddad — Software Engineer & AI Consultant Portfolio (leonardhaddad.com)" src="./assets/card-portfolio-dark.svg" width="408" /></picture></a><a href="https://isratech.software"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-isratech-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-isratech-light.svg" /><img alt="IsraTech — AI Integration, Software Consulting & Citadel Security (isratech.software)" src="./assets/card-isratech-dark.svg" width="408" /></picture></a><a href="https://glassdock.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-glassdock-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-glassdock-light.svg" /><img alt="GlassDock — Lightweight Ad-Free Dark-Glass Custom TV Launcher for Fire TV, Android TV & Google TV (glassdock.dev)" src="./assets/card-glassdock-dark.svg" width="408" /></picture></a><a href="https://github.com/leolion3?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-projects-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-projects-light.svg" /><img alt="Open Source Repositories & Research by Leonard Haddad (leolion3)" src="./assets/card-projects-dark.svg" width="408" /></picture></a>
 </p>
 
 <p align="center">
@@ -68,8 +68,49 @@
   </p>
 </details>
 
+---
+
 <br />
 
 <p align="center">
-  <a href="https://www.stackoverflow.com/users/13399409/leolion3" title="Stack Overflow"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/social-stackoverflow-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/social-stackoverflow-light.svg" /><img alt="Stack Overflow" src="./assets/icons/social-stackoverflow-dark.svg" width="44" height="44" /></picture></a><a href="https://medium.com/@leolion" title="Medium"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/social-medium-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/social-medium-light.svg" /><img alt="Medium" src="./assets/icons/social-medium-dark.svg" width="44" height="44" /></picture></a><a href="https://www.youtube.com/c/StrongLions" title="YouTube"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/social-youtube-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/social-youtube-light.svg" /><img alt="YouTube" src="./assets/icons/social-youtube-dark.svg" width="44" height="44" /></picture></a><a href="https://www.twitch.tv/xLeoLion3" title="Twitch"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/social-twitch-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/social-twitch-light.svg" /><img alt="Twitch" src="./assets/icons/social-twitch-dark.svg" width="44" height="44" /></picture></a>
+  <a href="https://leonardhaddad.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/lh-mark-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/lh-mark-light.svg" /><img alt="LH" src="./assets/icons/lh-mark-dark.svg" width="22" height="22" align="absmiddle" /></picture></a>&nbsp; <b>Leonard Haddad</b><br />
+  <sub>Israeli-German Software Engineer, AI Consultant &amp; Founder of <a href="https://isratech.software">IsraTech</a> — based in Bremen, Germany.</sub>
+</p>
+
+<p align="center">
+  <a href="https://www.instagram.com/xleolion3" title="Instagram"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/social-instagram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/social-instagram-light.svg" /><img alt="Instagram" src="./assets/icons/social-instagram-dark.svg" width="44" height="44" /></picture></a><a href="https://www.stackoverflow.com/users/13399409/leolion3" title="Stack Overflow"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/social-stackoverflow-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/social-stackoverflow-light.svg" /><img alt="Stack Overflow" src="./assets/icons/social-stackoverflow-dark.svg" width="44" height="44" /></picture></a><a href="https://medium.com/@leolion" title="Medium"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/social-medium-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/social-medium-light.svg" /><img alt="Medium" src="./assets/icons/social-medium-dark.svg" width="44" height="44" /></picture></a><a href="https://www.youtube.com/c/StrongLions" title="YouTube"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/social-youtube-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/social-youtube-light.svg" /><img alt="YouTube" src="./assets/icons/social-youtube-dark.svg" width="44" height="44" /></picture></a><a href="https://www.twitch.tv/xLeoLion3" title="Twitch"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/social-twitch-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/social-twitch-light.svg" /><img alt="Twitch" src="./assets/icons/social-twitch-dark.svg" width="44" height="44" /></picture></a>
+</p>
+
+<table align="center">
+  <tr>
+    <th align="left">Ecosystem</th>
+    <th align="left">Open Source &amp; Research</th>
+    <th align="left">Connect</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://leonardhaddad.com">Portfolio (Personal) ↗</a><br />
+      <a href="https://isratech.software">IsraTech (Business) ↗</a><br />
+      <a href="https://isratech.software/security">IsraTech Citadel (Security) ↗</a><br />
+      <a href="https://glassdock.dev">GlassDock (Fire TV Launcher) ↗</a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/leolion3/GlassDock">GlassDock on GitHub ↗</a><br />
+      <a href="https://github.com/leolion3/hp_officejet_8020">HP OfficeJet 8020 Proxy ↗</a><br />
+      <a href="https://github.com/leolion3/SmartNanoTubes-SmellInspector-Companion">SmellInspector ML Companion ↗</a><br />
+      <a href="https://leonardhaddad.com/#publications">Academic Publications ↗</a>
+    </td>
+    <td valign="top">
+      <a href="mailto:sales@isratech.software">sales@isratech.software</a><br />
+      <a href="https://www.linkedin.com/in/leonard-haddad/">LinkedIn ↗</a><br />
+      <a href="https://www.instagram.com/xleolion3">Instagram ↗</a><br />
+      <a href="https://www.buymeacoffee.com/leolion">Buy Me a Coffee ↗</a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <sub>
+    © Leonard Haddad · Bremen, Germany · <a href="mailto:sales@isratech.software">sales@isratech.software</a> &nbsp;·&nbsp; <a href="https://github.com/leolion3?tab=repositories">Open Source on GitHub</a> · <a href="https://leolions-merch.creator-spring.com/">Merch</a>
+  </sub>
 </p>
