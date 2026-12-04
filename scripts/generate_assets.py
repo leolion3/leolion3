@@ -148,6 +148,17 @@ def fetch_live_stats(username: str, token: str | None, fallback: dict) -> dict:
         if lang_bytes:
             stats["languages"] = dict(sorted(lang_bytes.items(), key=lambda kv: -kv[1]))
 
+        try:
+            release = github_request(
+                f"https://api.github.com/repos/{username}/GlassDock/releases/latest",
+                token,
+            )
+            tag = release.get("tag_name")
+            if tag:
+                stats["glassdock_version"] = tag
+        except Exception:
+            pass
+
         if token:
             try:
                 gql = github_request(
@@ -194,7 +205,10 @@ def fmt_num(n: int) -> str:
 
 def render_button(theme_name: str, label: str, icon_color: str, icon_svg: str, fill_bg: str | None = None) -> str:
     t = THEMES[theme_name]
-    w = max(84, int(est_width(label, 12.5) + 46))
+    inner_w = max(84, int(est_width(label, 12.5) + 46))
+    pad = 3
+    w = inner_w + pad * 2
+    h = 32 + pad * 2
     if fill_bg:
         bg = fill_bg
         border = fill_bg
@@ -206,10 +220,10 @@ def render_button(theme_name: str, label: str, icon_color: str, icon_svg: str, f
         text_color = t["text"]
         ic = icon_color
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="32" viewBox="0 0 {w} 32" fill="none" role="img" aria-label="{esc(label)}">
-  <rect x="0.5" y="0.5" width="{w - 1}" height="31" rx="8" fill="{bg}" stroke="{border}" stroke-width="1"/>
-  <g transform="translate(11, 8.5)">{icon_svg.replace("CURRENT_COLOR", ic)}</g>
-  <text x="32" y="20.5" font-family="{SANS}" font-size="12.5" font-weight="600" fill="{text_color}">{esc(label)}</text>
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" role="img" aria-label="{esc(label)}">
+  <rect x="{pad + 0.5}" y="{pad + 0.5}" width="{inner_w - 1}" height="31" rx="8" fill="{bg}" stroke="{border}" stroke-width="1"/>
+  <g transform="translate({pad + 11}, {pad + 8.5})">{icon_svg.replace("CURRENT_COLOR", ic)}</g>
+  <text x="{pad + 32}" y="{pad + 20.5}" font-family="{SANS}" font-size="12.5" font-weight="600" fill="{text_color}">{esc(label)}</text>
 </svg>
 '''
 
@@ -222,33 +236,39 @@ def render_project_card(
     line2: str,
     tags: list[str],
     accent: str,
-    icon_svg: str,
+    mark_svg: str,
 ) -> str:
     t = THEMES[theme_name]
-    icon_bg = "#161b22" if theme_name == "dark" else "#f6f8fa"
+    pad = 4
+    inner_w = 420
+    inner_h = 178
+    w = inner_w + pad * 2
+    h = inner_h + pad * 2
+    cx = w / 2.0
 
+    # Center tags horizontally as a single balanced row
+    tag_widths = [max(48, int(est_width(tag, 11.0) + 18)) for tag in tags]
+    gap = 8
+    total_tw = sum(tag_widths) + gap * max(0, len(tags) - 1)
+    tx = cx - total_tw / 2.0
     tag_parts: list[str] = []
-    tx = 20
-    for tag in tags:
-        tw = max(46, int(est_width(tag, 11.0) + 18))
+    for tag, tw in zip(tags, tag_widths):
         tag_parts.append(
-            f'<rect x="{tx}" y="114" width="{tw}" height="24" rx="6" fill="{t["tile"]}" stroke="{t["divider"]}" stroke-width="1"/>'
-            f'<text x="{tx + tw / 2:.1f}" y="130" text-anchor="middle" font-family="{MONO}" font-size="11" fill="{t["text_sub"]}">{esc(tag)}</text>'
+            f'<rect x="{tx:.1f}" y="{pad + 138}" width="{tw}" height="24" rx="6" fill="{t["tile"]}" stroke="{t["divider"]}" stroke-width="1"/>'
+            f'<text x="{tx + tw / 2.0:.1f}" y="{pad + 154}" text-anchor="middle" font-family="{MONO}" font-size="11" fill="{t["text_sub"]}">{esc(tag)}</text>'
         )
-        tx += tw + 8
+        tx += tw + gap
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="420" height="156" viewBox="0 0 420 156" fill="none" role="img" aria-label="{esc(title)}">
-  <rect x="0.5" y="0.5" width="419" height="155" rx="12" fill="{t['card']}" stroke="{t['border']}" stroke-width="1"/>
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" role="img" aria-label="{esc(title)}">
+  <rect x="{pad + 0.5}" y="{pad + 0.5}" width="{inner_w - 1}" height="{inner_h - 1}" rx="12" fill="{t['card']}" stroke="{t['border']}" stroke-width="1"/>
 
-  <rect x="20" y="18" width="36" height="36" rx="9" fill="{icon_bg}" stroke="{t['border']}" stroke-width="1"/>
-  <g transform="translate(29, 27)">{icon_svg.replace("CURRENT_COLOR", accent)}</g>
+  <g transform="translate({cx - 18:.1f}, {pad + 16})">{mark_svg}</g>
 
-  <text x="68" y="34" font-family="{SANS}" font-size="16" font-weight="700" fill="{t['text']}">{esc(title)}</text>
-  <text x="68" y="51" font-family="{MONO}" font-size="11.5" fill="{accent}">{esc(subtitle)}</text>
-  <text x="400" y="35" text-anchor="end" font-family="{SANS}" font-size="16" fill="{t['text_muted']}">↗</text>
+  <text x="{cx:.1f}" y="{pad + 72}" text-anchor="middle" font-family="{SANS}" font-size="16.5" font-weight="700" fill="{t['text']}">{esc(title)}</text>
+  <text x="{cx:.1f}" y="{pad + 89}" text-anchor="middle" font-family="{MONO}" font-size="11.5" fill="{accent}">{esc(subtitle)}</text>
 
-  <text x="20" y="78" font-family="{SANS}" font-size="13" fill="{t['text_sub']}">{esc(line1)}</text>
-  <text x="20" y="97" font-family="{SANS}" font-size="13" fill="{t['text_muted']}">{esc(line2)}</text>
+  <text x="{cx:.1f}" y="{pad + 111}" text-anchor="middle" font-family="{SANS}" font-size="12.8" fill="{t['text_sub']}">{esc(line1)}</text>
+  <text x="{cx:.1f}" y="{pad + 128}" text-anchor="middle" font-family="{SANS}" font-size="12.8" fill="{t['text_muted']}">{esc(line2)}</text>
 
   {"".join(tag_parts)}
 </svg>
@@ -355,19 +375,10 @@ def generate_all(stats: dict) -> None:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
 
     btn_icons = {
-        "portfolio": '<svg width="15" height="15" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="CURRENT_COLOR" stroke-width="2"/><ellipse cx="12" cy="12" rx="4" ry="9" stroke="CURRENT_COLOR" stroke-width="1.8"/><line x1="3" y1="12" x2="21" y2="12" stroke="CURRENT_COLOR" stroke-width="1.8"/></svg>',
-        "isratech": '<svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M12 2.5L20 6V11.8C20 16.9 16.6 20.6 12 22C7.4 20.6 4 16.9 4 11.8V6L12 2.5Z" stroke="CURRENT_COLOR" stroke-width="2" stroke-linejoin="round"/><path d="M9 12.2L11.2 14.4L15.4 9.8" stroke="CURRENT_COLOR" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-        "glassdock": '<svg width="15" height="15" viewBox="0 0 24 24" fill="none"><rect x="2.5" y="4.5" width="19" height="12.5" rx="2.5" stroke="CURRENT_COLOR" stroke-width="2"/><rect x="6" y="12.5" width="12" height="2.4" rx="1.2" fill="CURRENT_COLOR"/><line x1="8" y1="20" x2="16" y2="20" stroke="CURRENT_COLOR" stroke-width="2" stroke-linecap="round"/></svg>',
         "linkedin": '<svg width="15" height="15" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3.5" stroke="CURRENT_COLOR" stroke-width="2"/><circle cx="8" cy="8.5" r="1.2" fill="CURRENT_COLOR"/><line x1="8" y1="11.5" x2="8" y2="16.5" stroke="CURRENT_COLOR" stroke-width="2" stroke-linecap="round"/><path d="M12 16.5V11.5M12 13C12 11.9 13 11.2 14.3 11.2C15.6 11.2 16.5 12 16.5 13.4V16.5" stroke="CURRENT_COLOR" stroke-width="2" stroke-linecap="round"/></svg>',
         "email": '<svg width="15" height="15" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="CURRENT_COLOR" stroke-width="2"/><path d="M4 7L12 13L20 7" stroke="CURRENT_COLOR" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+        "merch": '<svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M8.5 4L4 7L6 11L8 10V20H16V10L18 11L20 7L15.5 4C14.8 5.2 13.5 6 12 6C10.5 6 9.2 5.2 8.5 4Z" stroke="CURRENT_COLOR" stroke-width="2" stroke-linejoin="round"/></svg>',
         "coffee": '<svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 8H16V15C16 17.8 13.8 20 11 20H10C7.2 20 5 17.8 5 15V8Z" stroke="CURRENT_COLOR" stroke-width="2" stroke-linejoin="round"/><path d="M16 10H18C19.4 10 20.5 11.1 20.5 12.5C20.5 13.9 19.4 15 18 15H16" stroke="CURRENT_COLOR" stroke-width="2"/><line x1="8" y1="4" x2="8" y2="6" stroke="CURRENT_COLOR" stroke-width="2" stroke-linecap="round"/><line x1="12" y1="4" x2="12" y2="6" stroke="CURRENT_COLOR" stroke-width="2" stroke-linecap="round"/></svg>',
-    }
-
-    card_icons = {
-        "portfolio": '<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="CURRENT_COLOR" stroke-width="2"/><ellipse cx="12" cy="12" rx="4" ry="9" stroke="CURRENT_COLOR" stroke-width="1.8"/><line x1="3" y1="12" x2="21" y2="12" stroke="CURRENT_COLOR" stroke-width="1.8"/></svg>',
-        "isratech": '<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2.5L20 6V11.8C20 16.9 16.6 20.6 12 22C7.4 20.6 4 16.9 4 11.8V6L12 2.5Z" stroke="CURRENT_COLOR" stroke-width="2" stroke-linejoin="round"/><path d="M9 12.2L11.2 14.4L15.4 9.8" stroke="CURRENT_COLOR" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-        "glassdock": '<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="2.5" y="4.5" width="19" height="12.5" rx="2.5" stroke="CURRENT_COLOR" stroke-width="2"/><rect x="6" y="12.5" width="12" height="2.4" rx="1.2" fill="CURRENT_COLOR"/><line x1="8" y1="20" x2="16" y2="20" stroke="CURRENT_COLOR" stroke-width="2" stroke-linecap="round"/></svg>',
-        "projects": '<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><polyline points="16 18 22 12 16 6" stroke="CURRENT_COLOR" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="8 6 2 12 8 18" stroke="CURRENT_COLOR" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     }
 
     gd_ver = stats.get("glassdock_version", "v1.3")
@@ -377,6 +388,41 @@ def generate_all(stats: dict) -> None:
         t = THEMES[theme_name]
         (ASSETS_DIR / f"stats-{theme_name}.svg").write_text(render_stats_card(theme_name, stats), encoding="utf-8")
         (ASSETS_DIR / f"languages-{theme_name}.svg").write_text(render_languages_card(theme_name, stats), encoding="utf-8")
+
+        blue = "#38bdf8" if theme_name == "dark" else "#0284c7"
+        purple = "#a78bfa" if theme_name == "dark" else "#7c3aed"
+        amber = "#eab308" if theme_name == "dark" else "#ca8a04"
+        lh_ink = "#0d1117" if theme_name == "dark" else "#ffffff"
+
+        card_marks = {
+            "portfolio": (
+                f'<rect width="36" height="36" rx="9" fill="{t["accent"]}"/>'
+                f'<text x="18" y="23.5" text-anchor="middle" font-family="{SANS}" font-size="14.5" font-weight="800" fill="{lh_ink}" letter-spacing="-0.5">LH.</text>'
+            ),
+            "isratech": (
+                f'<rect width="36" height="36" rx="9" fill="{t["tile"]}" stroke="{t["border"]}" stroke-width="1"/>'
+                f'<g transform="translate(8, 8)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none">'
+                f'<path d="M12 2.5L20 6V11.8C20 16.9 16.6 20.6 12 22C7.4 20.6 4 16.9 4 11.8V6L12 2.5Z" stroke="{blue}" stroke-width="2" stroke-linejoin="round"/>'
+                f'<path d="M9 12.2L11.2 14.4L15.4 9.8" stroke="{blue}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'
+                f'</svg></g>'
+            ),
+            "glassdock": (
+                f'<rect width="36" height="36" rx="9" fill="{t["tile"]}" stroke="{t["border"]}" stroke-width="1"/>'
+                f'<g transform="translate(7, 8)"><svg width="22" height="20" viewBox="0 0 26 24" fill="none">'
+                f'<rect x="2" y="3" width="22" height="14" rx="3" stroke="{purple}" stroke-width="1.8"/>'
+                f'<rect x="5.5" y="11.5" width="15" height="3.2" rx="1.6" fill="{purple}" fill-opacity="0.3" stroke="{purple}" stroke-width="1"/>'
+                f'<circle cx="9.2" cy="13.1" r="1" fill="{purple}"/><circle cx="13" cy="13.1" r="1" fill="{purple}"/><circle cx="16.8" cy="13.1" r="1" fill="{purple}"/>'
+                f'<line x1="9" y1="20.5" x2="17" y2="20.5" stroke="{purple}" stroke-width="1.8" stroke-linecap="round"/>'
+                f'</svg></g>'
+            ),
+            "projects": (
+                f'<rect width="36" height="36" rx="9" fill="{t["tile"]}" stroke="{t["border"]}" stroke-width="1"/>'
+                f'<g transform="translate(8, 8)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none">'
+                f'<polyline points="16 18 22 12 16 6" stroke="{amber}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'
+                f'<polyline points="8 6 2 12 8 18" stroke="{amber}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'
+                f'</svg></g>'
+            ),
+        }
 
         cards = [
             (
@@ -395,7 +441,7 @@ def generate_all(stats: dict) -> None:
                 "AI integration, custom software architecture, cloud",
                 "systems, and Citadel security & network infrastructure.",
                 ["AI", "Consulting", "Citadel"],
-                "#38bdf8" if theme_name == "dark" else "#0284c7",
+                blue,
             ),
             (
                 "glassdock",
@@ -404,7 +450,7 @@ def generate_all(stats: dict) -> None:
                 "Ad-free dark-glass custom TV launcher for Fire TV,",
                 "Android TV & Google TV with Home Assistant webhooks.",
                 ["Kotlin", "Fire TV", "Android TV"],
-                "#a78bfa" if theme_name == "dark" else "#7c3aed",
+                purple,
             ),
             (
                 "projects",
@@ -413,21 +459,19 @@ def generate_all(stats: dict) -> None:
                 "HP OfficeJet 8020 Proxy · SmellInspector ML Companion",
                 "Easy File Transfer · RoboCup B-More-Human · RS3 Bot.",
                 ["Python", "TypeScript", "C++"],
-                "#eab308" if theme_name == "dark" else "#ca8a04",
+                amber,
             ),
         ]
         for key, title, sub, l1, l2, tags, accent in cards:
             (ASSETS_DIR / f"card-{key}-{theme_name}.svg").write_text(
-                render_project_card(theme_name, title, sub, l1, l2, tags, accent, card_icons[key]),
+                render_project_card(theme_name, title, sub, l1, l2, tags, accent, card_marks[key]),
                 encoding="utf-8",
             )
 
         buttons = [
-            ("portfolio", "leonardhaddad.com", t["accent"], None),
-            ("isratech", "isratech.software", "#38bdf8" if theme_name == "dark" else "#0284c7", None),
-            ("glassdock", "glassdock.dev", "#a78bfa" if theme_name == "dark" else "#7c3aed", None),
             ("linkedin", "LinkedIn", "#0a66c2", None),
-            ("email", "Email", t["text_muted"], None),
+            ("email", "Email", t["accent"], None),
+            ("merch", "Merch", purple, None),
             ("coffee", "Buy Me a Coffee", "#111827", "#FFDD00"),
         ]
         for key, label, ic, fill_bg in buttons:
