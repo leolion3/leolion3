@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="368" height="204" viewBox="0 0 368 204" fill="none" role="img" aria-label="More Builds &amp; Research">
   <defs>
-    <linearGradient id="csh_morebuildsl" x1="4" y1="4" x2="224" y2="149" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45"/>
-      <stop offset="55%" stop-color="#ffffff" stop-opacity="0"/>
+    <linearGradient id="csh_morebuildsl" x1="4" y1="4" x2="244" y2="159" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.045"/>
+      <stop offset="40%" stop-color="#0f172a" stop-opacity="0.01"/>
+      <stop offset="72%" stop-color="#0f172a" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="crim_morebuildsl" x1="4" y1="4" x2="4" y2="200" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.14"/>
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#0f172a" stop-opacity="0.07"/>
     </linearGradient>
     <clipPath id="cclip_morebuildsl">
@@ -14,9 +15,8 @@
   </defs>
 
   <g clip-path="url(#cclip_morebuildsl)">
-    <rect x="4" y="4" width="360" height="196" fill="#0f172a" fill-opacity="0.035"/>
     <rect x="4" y="4" width="360" height="196" fill="url(#csh_morebuildsl)"/>
-    <line x1="40" y1="5" x2="328" y2="5" stroke="rgba(255,255,255,0.85)" stroke-width="1" stroke-linecap="round"/>
+    <line x1="40" y1="5" x2="328" y2="5" stroke="rgba(255,255,255,0.9)" stroke-width="1" stroke-linecap="round"/>
 
     <g transform="translate(162.0, 19)"><rect width="44" height="44" rx="11" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/><g transform="translate(11, 11)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><polyline points="16 18 22 12 16 6" stroke="#ca8a04" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="8 6 2 12 8 18" stroke="#ca8a04" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></g></g>
 
@@ -26,7 +26,7 @@
     <text x="184.0" y="127" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#334155">HP OfficeJet Proxy · SmellInspector</text>
     <text x="184.0" y="145" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#656d76">File Transfer · RoboCup · RS3 Bot.</text>
 
-    <rect x="75.5" y="158" width="60" height="26" rx="7" fill="#ffffff" fill-opacity="0.75" stroke="rgba(15,23,42,0.10)" stroke-width="1"/><text x="105.5" y="175" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#334155">Python</text><rect x="143.5" y="158" width="87" height="26" rx="7" fill="#ffffff" fill-opacity="0.75" stroke="rgba(15,23,42,0.10)" stroke-width="1"/><text x="187.0" y="175" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#334155">TypeScript</text><rect x="238.5" y="158" width="54" height="26" rx="7" fill="#ffffff" fill-opacity="0.75" stroke="rgba(15,23,42,0.10)" stroke-width="1"/><text x="265.5" y="175" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#334155">C++</text>
+    <rect x="75.5" y="158" width="60" height="26" rx="7" fill="none" stroke="rgba(15,23,42,0.12)" stroke-width="1"/><text x="105.5" y="175" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#334155">Python</text><rect x="143.5" y="158" width="87" height="26" rx="7" fill="none" stroke="rgba(15,23,42,0.12)" stroke-width="1"/><text x="187.0" y="175" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#334155">TypeScript</text><rect x="238.5" y="158" width="54" height="26" rx="7" fill="none" stroke="rgba(15,23,42,0.12)" stroke-width="1"/><text x="265.5" y="175" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#334155">C++</text>
   </g>
 
   <rect x="4.5" y="4.5" width="359" height="195" rx="15.5" fill="none" stroke="url(#crim_morebuildsl)" stroke-width="1"/>

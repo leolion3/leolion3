@@ -228,44 +228,42 @@ def inline_svg_logo(path: Path, size: int, prefix: str) -> str:
 
 def render_hero(theme_name: str, leolion_uri: str) -> str:
     is_dark = theme_name == "dark"
-    w, h = 480, 218
+    w, h = 640, 276
     cx = w / 2.0
 
     if is_dark:
-        glass_fill = "#ffffff"
-        glass_op = "0.055"
-        sheen_op = "0.07"
-        rim_top, rim_bot = "0.22", "0.08"
-        pill_fill, pill_op = "#ffffff", "0.045"
-        pill_stroke = "rgba(255,255,255,0.12)"
+        shine_1, shine_2 = "0.075", "0.02"
+        rim_top, rim_bot = "0.24", "0.08"
+        rim_col = "#ffffff"
+        top_glint = "rgba(255,255,255,0.34)"
+        pill_stroke = "rgba(255,255,255,0.15)"
         text_main = "#f0f6fc"
-        text_sub = "#9ca3af"
+        text_sub = "#c9d1d9"
         text_muted = "#8b949e"
-        code_1 = "#e6edf3"
-        code_2 = "#f0f6fc"
-        bolt_color = "#eab308"
+        code_1 = "#f0f6fc"
+        code_2 = "#38bdf8"
+        bolt_color = "#facc15"
     else:
-        glass_fill = "#0f172a"
-        glass_op = "0.035"
-        sheen_op = "0.45"
-        rim_top, rim_bot = "0.14", "0.08"
-        pill_fill, pill_op = "#ffffff", "0.72"
-        pill_stroke = "rgba(15,23,42,0.10)"
+        shine_1, shine_2 = "0.05", "0.015"
+        rim_top, rim_bot = "0.18", "0.08"
+        rim_col = "#0f172a"
+        top_glint = "rgba(255,255,255,0.9)"
+        pill_stroke = "rgba(15,23,42,0.13)"
         text_main = "#1f2328"
-        text_sub = "#4b5563"
+        text_sub = "#334155"
         text_muted = "#656d76"
         code_1 = "#1f2328"
-        code_2 = "#0f172a"
+        code_2 = "#0284c7"
         bolt_color = "#ca8a04"
 
-    rim_col = "#ffffff" if is_dark else "#0f172a"
-    top_glint = "rgba(255,255,255,0.28)" if is_dark else "rgba(255,255,255,0.85)"
+    shine_col = "#ffffff" if is_dark else "#0f172a"
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" role="img" aria-label="Hey, I'm Leonard Haddad — a whole IT department in one person, Real-life Tony Stark">
   <defs>
-    <linearGradient id="vhSheen" x1="0" y1="0" x2="{w * 0.65:.0f}" y2="{h * 0.75:.0f}" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="{sheen_op}"/>
-      <stop offset="55%" stop-color="#ffffff" stop-opacity="0"/>
+    <linearGradient id="vhSheen" x1="0" y1="0" x2="{w * 0.7:.0f}" y2="{h * 0.85:.0f}" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="{shine_col}" stop-opacity="{shine_1}"/>
+      <stop offset="42%" stop-color="{shine_col}" stop-opacity="{shine_2}"/>
+      <stop offset="72%" stop-color="{shine_col}" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="vhRim" x1="0" y1="0" x2="0" y2="{h}" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="{rim_col}" stop-opacity="{rim_top}"/>
@@ -275,25 +273,24 @@ def render_hero(theme_name: str, leolion_uri: str) -> str:
       <rect width="{w}" height="{h}" rx="20"/>
     </clipPath>
     <clipPath id="vhLogo">
-      <circle cx="{cx:.1f}" cy="38" r="20"/>
+      <circle cx="{cx:.1f}" cy="44" r="23"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#vhClip)">
-    <rect width="{w}" height="{h}" fill="{glass_fill}" fill-opacity="{glass_op}"/>
     <rect width="{w}" height="{h}" fill="url(#vhSheen)"/>
-    <line x1="48" y1="1" x2="{w - 48}" y2="1" stroke="{top_glint}" stroke-width="1" stroke-linecap="round"/>
+    <line x1="64" y1="1" x2="{w - 64}" y2="1" stroke="{top_glint}" stroke-width="1" stroke-linecap="round"/>
 
-    <circle cx="{cx:.1f}" cy="38" r="21" fill="#ffffff" stroke="url(#vhRim)" stroke-width="1"/>
-    <image href="{leolion_uri}" x="{cx - 20:.1f}" y="18" width="40" height="40" clip-path="url(#vhLogo)" preserveAspectRatio="xMidYMid slice"/>
+    <circle cx="{cx:.1f}" cy="44" r="24.5" fill="#ffffff" stroke="url(#vhRim)" stroke-width="1.2"/>
+    <image href="{leolion_uri}" x="{cx - 23:.1f}" y="21" width="46" height="46" clip-path="url(#vhLogo)" preserveAspectRatio="xMidYMid slice"/>
 
-    <text x="{cx:.1f}" y="86" text-anchor="middle" font-family="{SANS}" font-size="21" font-weight="700" fill="{text_main}" letter-spacing="-0.3">Hey, I'm Leonard Haddad 👋</text>
-    <text x="{cx:.1f}" y="108" text-anchor="middle" font-family="{SANS}" font-size="13" fill="{text_sub}">Software engineer from Israel, living in Germany</text>
+    <text x="{cx:.1f}" y="106" text-anchor="middle" font-family="{SANS}" font-size="31" font-weight="800" fill="{text_main}" letter-spacing="-0.6">Hey, I'm Leonard Haddad 👋</text>
+    <text x="{cx:.1f}" y="133" text-anchor="middle" font-family="{SANS}" font-size="14.5" font-weight="500" fill="{text_sub}">Software engineer from Israel, living in Germany · IsraTech &amp; GlassDock</text>
 
-    <rect x="26" y="124" width="{w - 52}" height="76" rx="13" fill="{pill_fill}" fill-opacity="{pill_op}" stroke="{pill_stroke}" stroke-width="1"/>
-    <text x="{cx:.1f}" y="144" text-anchor="middle" font-family="{SANS}" font-size="11.5" font-style="italic" fill="{text_muted}">described by colleagues, clients, friends and family as</text>
-    <text x="{cx:.1f}" y="166" text-anchor="middle" font-family="{MONO}" font-size="13.5" font-weight="600" fill="{code_1}">"a whole IT department - in one person."</text>
-    <text x="{cx:.1f}" y="188" text-anchor="middle" font-family="{MONO}" font-size="14" font-weight="700" fill="{code_2}"><tspan fill="{bolt_color}">⚡</tspan> "Real-life Tony Stark" <tspan fill="{bolt_color}">⚡</tspan></text>
+    <rect x="56" y="152" width="{w - 112}" height="96" rx="15" fill="none" stroke="{pill_stroke}" stroke-width="1"/>
+    <text x="{cx:.1f}" y="176" text-anchor="middle" font-family="{SANS}" font-size="12.5" font-style="italic" fill="{text_muted}">described by colleagues, clients, friends and family as</text>
+    <text x="{cx:.1f}" y="203" text-anchor="middle" font-family="{MONO}" font-size="15.5" font-weight="700" fill="{code_1}">"a whole IT department - in one person."</text>
+    <text x="{cx:.1f}" y="231" text-anchor="middle" font-family="{MONO}" font-size="16" font-weight="800" fill="{code_2}"><tspan fill="{bolt_color}">⚡</tspan> "Real-life Tony Stark" <tspan fill="{bolt_color}">⚡</tspan></text>
   </g>
 
   <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="19.5" fill="none" stroke="url(#vhRim)" stroke-width="1"/>
@@ -351,22 +348,20 @@ def render_project_card(
     total_tw = sum(tag_widths) + gap * max(0, len(tags) - 1)
     tx = cx - total_tw / 2.0
 
-    glass_fill = "#ffffff" if is_dark else "#0f172a"
-    glass_op = "0.05" if is_dark else "0.035"
-    sheen_op = "0.065" if is_dark else "0.45"
+    shine_col = "#ffffff" if is_dark else "#0f172a"
+    shine_1 = "0.07" if is_dark else "0.045"
+    shine_2 = "0.02" if is_dark else "0.01"
     rim_col = "#ffffff" if is_dark else "#0f172a"
-    rim_top = "0.22" if is_dark else "0.14"
+    rim_top = "0.22" if is_dark else "0.16"
     rim_bot = "0.08" if is_dark else "0.07"
-    top_glint = "rgba(255,255,255,0.28)" if is_dark else "rgba(255,255,255,0.85)"
+    top_glint = "rgba(255,255,255,0.32)" if is_dark else "rgba(255,255,255,0.9)"
 
-    tag_bg = "#ffffff" if is_dark else "#ffffff"
-    tag_op = "0.06" if is_dark else "0.75"
-    tag_stroke = "rgba(255,255,255,0.12)" if is_dark else "rgba(15,23,42,0.10)"
+    tag_stroke = "rgba(255,255,255,0.14)" if is_dark else "rgba(15,23,42,0.12)"
 
     tag_parts: list[str] = []
     for tag, tw in zip(tags, tag_widths):
         tag_parts.append(
-            f'<rect x="{tx:.1f}" y="{pad + 154}" width="{tw}" height="26" rx="7" fill="{tag_bg}" fill-opacity="{tag_op}" stroke="{tag_stroke}" stroke-width="1"/>'
+            f'<rect x="{tx:.1f}" y="{pad + 154}" width="{tw}" height="26" rx="7" fill="none" stroke="{tag_stroke}" stroke-width="1"/>'
             f'<text x="{tx + tw / 2.0:.1f}" y="{pad + 171}" text-anchor="middle" font-family="{MONO}" font-size="12" fill="{t["text_sub"]}">{esc(tag)}</text>'
         )
         tx += tw + gap
@@ -375,9 +370,10 @@ def render_project_card(
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" role="img" aria-label="{esc(title)}">
   <defs>
-    <linearGradient id="csh_{uid}" x1="{pad}" y1="{pad}" x2="{pad + 220}" y2="{pad + 145}" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="{sheen_op}"/>
-      <stop offset="55%" stop-color="#ffffff" stop-opacity="0"/>
+    <linearGradient id="csh_{uid}" x1="{pad}" y1="{pad}" x2="{pad + 240}" y2="{pad + 155}" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="{shine_col}" stop-opacity="{shine_1}"/>
+      <stop offset="40%" stop-color="{shine_col}" stop-opacity="{shine_2}"/>
+      <stop offset="72%" stop-color="{shine_col}" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="crim_{uid}" x1="{pad}" y1="{pad}" x2="{pad}" y2="{pad + inner_h}" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="{rim_col}" stop-opacity="{rim_top}"/>
@@ -389,7 +385,6 @@ def render_project_card(
   </defs>
 
   <g clip-path="url(#cclip_{uid})">
-    <rect x="{pad}" y="{pad}" width="{inner_w}" height="{inner_h}" fill="{glass_fill}" fill-opacity="{glass_op}"/>
     <rect x="{pad}" y="{pad}" width="{inner_w}" height="{inner_h}" fill="url(#csh_{uid})"/>
     <line x1="{pad + 36}" y1="{pad + 1}" x2="{pad + inner_w - 36}" y2="{pad + 1}" stroke="{top_glint}" stroke-width="1" stroke-linecap="round"/>
 

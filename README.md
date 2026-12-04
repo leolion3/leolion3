@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://leonardhaddad.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img alt="Hey, I'm Leonard Haddad — Software engineer from Israel, living in Germany. Described as a whole IT department in one person, Real-life Tony Stark." src="./assets/hero-dark.svg" width="520" /></picture></a>
+  <a href="https://leonardhaddad.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img alt="Hey, I'm Leonard Haddad — Software engineer from Israel, living in Germany. Described as a whole IT department in one person, Real-life Tony Stark." src="./assets/hero-dark.svg" width="816" /></picture></a>
 </p>
 
 <p align="center">
