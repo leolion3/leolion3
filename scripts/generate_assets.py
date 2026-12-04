@@ -214,13 +214,43 @@ def render_button(theme_name: str, label: str, icon_color: str, icon_svg: str, f
 '''
 
 
-def render_tech_pill(theme_name: str, label: str, dot_color: str) -> str:
+def render_project_card(
+    theme_name: str,
+    title: str,
+    subtitle: str,
+    line1: str,
+    line2: str,
+    tags: list[str],
+    accent: str,
+    icon_svg: str,
+) -> str:
     t = THEMES[theme_name]
-    w = max(52, int(est_width(label, 12.0) + 32))
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="28" viewBox="0 0 {w} 28" fill="none" role="img" aria-label="{esc(label)}">
-  <rect x="0.5" y="0.5" width="{w - 1}" height="27" rx="7" fill="{t['tile']}" stroke="{t['border']}" stroke-width="1"/>
-  <circle cx="13" cy="14" r="4" fill="{dot_color}"/>
-  <text x="23" y="18" font-family="{SANS}" font-size="12" font-weight="600" fill="{t['text_sub']}">{esc(label)}</text>
+    icon_bg = "#161b22" if theme_name == "dark" else "#f6f8fa"
+
+    tag_parts: list[str] = []
+    tx = 20
+    for tag in tags:
+        tw = max(46, int(est_width(tag, 11.0) + 18))
+        tag_parts.append(
+            f'<rect x="{tx}" y="114" width="{tw}" height="24" rx="6" fill="{t["tile"]}" stroke="{t["divider"]}" stroke-width="1"/>'
+            f'<text x="{tx + tw / 2:.1f}" y="130" text-anchor="middle" font-family="{MONO}" font-size="11" fill="{t["text_sub"]}">{esc(tag)}</text>'
+        )
+        tx += tw + 8
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="420" height="156" viewBox="0 0 420 156" fill="none" role="img" aria-label="{esc(title)}">
+  <rect x="0.5" y="0.5" width="419" height="155" rx="12" fill="{t['card']}" stroke="{t['border']}" stroke-width="1"/>
+
+  <rect x="20" y="18" width="36" height="36" rx="9" fill="{icon_bg}" stroke="{t['border']}" stroke-width="1"/>
+  <g transform="translate(29, 27)">{icon_svg.replace("CURRENT_COLOR", accent)}</g>
+
+  <text x="68" y="34" font-family="{SANS}" font-size="16" font-weight="700" fill="{t['text']}">{esc(title)}</text>
+  <text x="68" y="51" font-family="{MONO}" font-size="11.5" fill="{accent}">{esc(subtitle)}</text>
+  <text x="400" y="35" text-anchor="end" font-family="{SANS}" font-size="16" fill="{t['text_muted']}">↗</text>
+
+  <text x="20" y="78" font-family="{SANS}" font-size="13" fill="{t['text_sub']}">{esc(line1)}</text>
+  <text x="20" y="97" font-family="{SANS}" font-size="13" fill="{t['text_muted']}">{esc(line2)}</text>
+
+  {"".join(tag_parts)}
 </svg>
 '''
 
@@ -323,8 +353,6 @@ def render_languages_card(theme_name: str, stats: dict) -> str:
 
 def generate_all(stats: dict) -> None:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
-    tech_dir = ASSETS_DIR / "tech"
-    tech_dir.mkdir(parents=True, exist_ok=True)
 
     btn_icons = {
         "portfolio": '<svg width="15" height="15" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="CURRENT_COLOR" stroke-width="2"/><ellipse cx="12" cy="12" rx="4" ry="9" stroke="CURRENT_COLOR" stroke-width="1.8"/><line x1="3" y1="12" x2="21" y2="12" stroke="CURRENT_COLOR" stroke-width="1.8"/></svg>',
@@ -335,38 +363,69 @@ def generate_all(stats: dict) -> None:
         "coffee": '<svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 8H16V15C16 17.8 13.8 20 11 20H10C7.2 20 5 17.8 5 15V8Z" stroke="CURRENT_COLOR" stroke-width="2" stroke-linejoin="round"/><path d="M16 10H18C19.4 10 20.5 11.1 20.5 12.5C20.5 13.9 19.4 15 18 15H16" stroke="CURRENT_COLOR" stroke-width="2"/><line x1="8" y1="4" x2="8" y2="6" stroke="CURRENT_COLOR" stroke-width="2" stroke-linecap="round"/><line x1="12" y1="4" x2="12" y2="6" stroke="CURRENT_COLOR" stroke-width="2" stroke-linecap="round"/></svg>',
     }
 
-    tech_items = [
-        ("python", "Python", "#3776ab"),
-        ("java", "Java", "#f89820"),
-        ("typescript", "TypeScript", "#3178c6"),
-        ("kotlin", "Kotlin", "#a97bff"),
-        ("go", "Go", "#00add8"),
-        ("csharp", "C#", "#68217a"),
-        ("cpp", "C / C++", "#00599c"),
-        ("fastapi", "FastAPI", "#05998b"),
-        ("spring", "Spring Boot", "#6db33f"),
-        ("react", "React", "#38bdf8"),
-        ("docker", "Docker", "#2496ed"),
-        ("kubernetes", "Kubernetes", "#326ce5"),
-        ("aws", "AWS", "#ff9900"),
-        ("azure", "Azure", "#0089d6"),
-        ("postgres", "PostgreSQL", "#336791"),
-        ("rabbitmq", "RabbitMQ", "#ff6600"),
-        ("openai", "OpenAI", "#10a37f"),
-        ("claude", "Claude", "#d97757"),
-        ("linux", "Linux", "#eab308"),
-        ("unifi", "UniFi", "#0559c9"),
-    ]
+    card_icons = {
+        "portfolio": '<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="CURRENT_COLOR" stroke-width="2"/><ellipse cx="12" cy="12" rx="4" ry="9" stroke="CURRENT_COLOR" stroke-width="1.8"/><line x1="3" y1="12" x2="21" y2="12" stroke="CURRENT_COLOR" stroke-width="1.8"/></svg>',
+        "isratech": '<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2.5L20 6V11.8C20 16.9 16.6 20.6 12 22C7.4 20.6 4 16.9 4 11.8V6L12 2.5Z" stroke="CURRENT_COLOR" stroke-width="2" stroke-linejoin="round"/><path d="M9 12.2L11.2 14.4L15.4 9.8" stroke="CURRENT_COLOR" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+        "glassdock": '<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="2.5" y="4.5" width="19" height="12.5" rx="2.5" stroke="CURRENT_COLOR" stroke-width="2"/><rect x="6" y="12.5" width="12" height="2.4" rx="1.2" fill="CURRENT_COLOR"/><line x1="8" y1="20" x2="16" y2="20" stroke="CURRENT_COLOR" stroke-width="2" stroke-linecap="round"/></svg>',
+        "projects": '<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><polyline points="16 18 22 12 16 6" stroke="CURRENT_COLOR" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="8 6 2 12 8 18" stroke="CURRENT_COLOR" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    }
+
+    gd_ver = stats.get("glassdock_version", "v1.3")
+    pub_repos = stats.get("public_repos", 36)
 
     for theme_name in ("dark", "light"):
         t = THEMES[theme_name]
         (ASSETS_DIR / f"stats-{theme_name}.svg").write_text(render_stats_card(theme_name, stats), encoding="utf-8")
         (ASSETS_DIR / f"languages-{theme_name}.svg").write_text(render_languages_card(theme_name, stats), encoding="utf-8")
 
+        cards = [
+            (
+                "portfolio",
+                "leonardhaddad.com",
+                "Portfolio · Horváth.AI · ex-DLR & adesso",
+                "Career timeline, academic theses, and 30+ open-source",
+                "scripts & utilities across Python, Bash, and PowerShell.",
+                ["Portfolio", "Publications", "Tools"],
+                t["accent"],
+            ),
+            (
+                "isratech",
+                "isratech.software",
+                "Founder & CEO · IsraTech",
+                "AI integration, custom software architecture, cloud",
+                "systems, and Citadel security & network infrastructure.",
+                ["AI", "Consulting", "Citadel"],
+                "#38bdf8" if theme_name == "dark" else "#0284c7",
+            ),
+            (
+                "glassdock",
+                "glassdock.dev",
+                f"Open Source · {gd_ver}",
+                "Ad-free dark-glass custom TV launcher for Fire TV,",
+                "Android TV & Google TV with Home Assistant webhooks.",
+                ["Kotlin", "Fire TV", "Android TV"],
+                "#a78bfa" if theme_name == "dark" else "#7c3aed",
+            ),
+            (
+                "projects",
+                "More Builds & Research",
+                f"{pub_repos} Public Repositories",
+                "HP OfficeJet 8020 Proxy · SmellInspector ML Companion",
+                "Easy File Transfer · RoboCup B-More-Human · RS3 Bot.",
+                ["Python", "TypeScript", "C++"],
+                "#eab308" if theme_name == "dark" else "#ca8a04",
+            ),
+        ]
+        for key, title, sub, l1, l2, tags, accent in cards:
+            (ASSETS_DIR / f"card-{key}-{theme_name}.svg").write_text(
+                render_project_card(theme_name, title, sub, l1, l2, tags, accent, card_icons[key]),
+                encoding="utf-8",
+            )
+
         buttons = [
             ("portfolio", "leonardhaddad.com", t["accent"], None),
-            ("isratech", "isratech.software", "#38bdf8", None),
-            ("glassdock", "glassdock.dev", "#a78bfa", None),
+            ("isratech", "isratech.software", "#38bdf8" if theme_name == "dark" else "#0284c7", None),
+            ("glassdock", "glassdock.dev", "#a78bfa" if theme_name == "dark" else "#7c3aed", None),
             ("linkedin", "LinkedIn", "#0a66c2", None),
             ("email", "Email", t["text_muted"], None),
             ("coffee", "Buy Me a Coffee", "#111827", "#FFDD00"),
@@ -374,12 +433,6 @@ def generate_all(stats: dict) -> None:
         for key, label, ic, fill_bg in buttons:
             (ASSETS_DIR / f"btn-{key}-{theme_name}.svg").write_text(
                 render_button(theme_name, label, ic, btn_icons[key], fill_bg=fill_bg),
-                encoding="utf-8",
-            )
-
-        for slug, label, color in tech_items:
-            (tech_dir / f"{slug}-{theme_name}.svg").write_text(
-                render_tech_pill(theme_name, label, color),
                 encoding="utf-8",
             )
 
