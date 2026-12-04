@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="163" height="36" viewBox="0 0 163 36" fill="none" role="img" aria-label="isratech.software">
-  <rect x="0.5" y="0.5" width="162" height="35" rx="9" fill="#0f172a" stroke="#334155" stroke-width="1"/>
-  <g transform="translate(13, 10)" color="#22c55e"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 2.5L20 6V11.8C20 16.9 16.6 20.6 12 22C7.4 20.6 4 16.9 4 11.8V6L12 2.5Z" stroke="#22c55e" stroke-width="2" stroke-linejoin="round"/><path d="M9 12.2L11.2 14.4L15.4 9.8" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></g>
-  <text x="35" y="22.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#f8fafc">isratech.software</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="157" height="32" viewBox="0 0 157 32" fill="none" role="img" aria-label="isratech.software">
+  <rect x="0.5" y="0.5" width="156" height="31" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <g transform="translate(11, 8.5)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M12 2.5L20 6V11.8C20 16.9 16.6 20.6 12 22C7.4 20.6 4 16.9 4 11.8V6L12 2.5Z" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round"/><path d="M9 12.2L11.2 14.4L15.4 9.8" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></g>
+  <text x="32" y="20.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#f0f6fc">isratech.software</text>
 </svg>
